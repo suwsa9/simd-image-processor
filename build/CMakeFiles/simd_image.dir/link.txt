@@ -1,0 +1,2 @@
+/usr/bin/ar qc libsimd_image.a CMakeFiles/simd_image.dir/src/image.c.o
+/usr/bin/ranlib libsimd_image.a

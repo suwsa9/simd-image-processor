@@ -1,0 +1,1 @@
+/usr/bin/cc -O3 -DNDEBUG -arch arm64 -Wl,-search_paths_first -Wl,-headerpad_max_install_names CMakeFiles/simd_image_tests.dir/tests/test_image.c.o -o simd_image_tests  libsimd_image.a

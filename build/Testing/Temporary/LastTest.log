@@ -1,0 +1,19 @@
+Start testing: Nov 03 20:48 MST
+----------------------------------------------------------
+1/1 Testing: simd_image_tests
+1/1 Test: simd_image_tests
+Command: "/Users/susanna/simd/build/simd_image_tests"
+Directory: /Users/susanna/simd/build
+"simd_image_tests" start time: Nov 03 20:48 MST
+Output:
+----------------------------------------------------------
+All image engine tests passed
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"simd_image_tests" end time: Nov 03 20:48 MST
+"simd_image_tests" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Nov 03 20:48 MST

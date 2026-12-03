@@ -1,0 +1,6 @@
+/Users/susanna/simd/build/CMakeFiles/simd_image.dir
+/Users/susanna/simd/build/CMakeFiles/simd-image.dir
+/Users/susanna/simd/build/CMakeFiles/simd_image_tests.dir
+/Users/susanna/simd/build/CMakeFiles/test.dir
+/Users/susanna/simd/build/CMakeFiles/edit_cache.dir
+/Users/susanna/simd/build/CMakeFiles/rebuild_cache.dir
