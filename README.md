@@ -1,8 +1,6 @@
 # SIMD Image Processing Engine
 
-A compact C11 grayscale image-processing engine with scalar and
-runtime-dispatched AVX2 convolution implementations. On CPUs without AVX2
-(including Apple silicon), automatic mode uses the scalar implementation.
+C11 grayscale image-processing engine with scalar and runtime-dispatched AVX2 convolution implementations. 
 
 ## Build
 
